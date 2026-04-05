@@ -1,0 +1,13 @@
+pandas==2.2.3
+numpy==2.2.4
+scipy==1.15.2
+statsmodels==0.14.4
+openpyxl==3.1.5
+sqlalchemy==2.0.39
+psycopg2-binary==2.9.10
+python-dotenv==1.0.1
+faker==37.1.0
+pytest==8.3.5
+dbt-core==1.9.2
+dbt-postgres==1.9.0
+
